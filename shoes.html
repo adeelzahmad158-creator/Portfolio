@@ -1,0 +1,1876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>INSIGNIA — Pakistan's Premier Fashion House</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --gold: #c9a84c;
+  --gold-light: #f0d080;
+  --gold-dark: #8b6914;
+  --deep: #0d0d0d;
+  --charcoal: #1a1a1a;
+  --blush: #f5e6d8;
+  --rose: #d4526e;
+  --ivory: #faf7f2;
+  --teal: #2a7c7c;
+  --cream: #f9f3ea;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--ivory);
+  color: var(--deep);
+  overflow-x: hidden;
+}
+
+/* ANNOUNCEMENT BAR */
+.announce-bar {
+  background: linear-gradient(90deg, var(--rose), #a03050, var(--rose));
+  background-size: 200% 100%;
+  animation: shimmerBar 4s linear infinite;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.78rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+@keyframes shimmerBar {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 200% 0%; }
+}
+
+/* NAVBAR */
+.navbar-custom {
+  background: rgba(13,13,13,0.97);
+  backdrop-filter: blur(20px);
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(201,168,76,0.25);
+  transition: all 0.4s ease;
+}
+
+.navbar-brand-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 6px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light), var(--gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-transform: uppercase;
+}
+
+.nav-link-custom {
+  color: rgba(255,255,255,0.85) !important;
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 8px 16px !important;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-link-custom::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-link-custom:hover {
+  color: var(--gold) !important;
+}
+
+.nav-link-custom:hover::after { width: 70%; }
+
+.nav-icons a {
+  color: rgba(255,255,255,0.8);
+  font-size: 1rem;
+  margin-left: 18px;
+  transition: all 0.3s;
+}
+.nav-icons a:hover { color: var(--gold); transform: scale(1.2); }
+
+/* HERO */
+.hero {
+  height: 100vh;
+  min-height: 680px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #0d0d0d 0%, #1a0a18 40%, #0a1a1a 100%);
+  z-index: 0;
+}
+
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 70% 50%, rgba(201,168,76,0.12) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 20% 80%, rgba(212,82,110,0.10) 0%, transparent 60%);
+}
+
+.hero-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  background-image: repeating-linear-gradient(
+    45deg,
+    var(--gold) 0px, var(--gold) 1px,
+    transparent 1px, transparent 40px
+  );
+}
+
+.hero-visual {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 55%;
+  overflow: hidden;
+}
+
+.hero-shoe-display {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* SVG Shoe Illustration */
+.shoe-svg-wrap {
+  animation: floatShoe 5s ease-in-out infinite;
+  filter: drop-shadow(0 40px 80px rgba(201,168,76,0.3));
+}
+
+@keyframes floatShoe {
+  0%, 100% { transform: translateY(0px) rotate(-3deg); }
+  50% { transform: translateY(-20px) rotate(-3deg); }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 60px;
+}
+
+.hero-eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 5px;
+  color: var(--gold);
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: fadeUp 1s 0.2s forwards;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 900;
+  color: white;
+  line-height: 1.05;
+  margin-bottom: 12px;
+  opacity: 0;
+  animation: fadeUp 1s 0.4s forwards;
+}
+
+.hero-title .italic {
+  font-style: italic;
+  color: var(--gold-light);
+}
+
+.hero-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem;
+  font-style: italic;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 40px;
+  opacity: 0;
+  animation: fadeUp 1s 0.6s forwards;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  color: var(--deep);
+  border: none;
+  padding: 16px 44px;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+  border-radius: 0;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  animation: fadeUp 1s 0.8s forwards;
+}
+
+.btn-gold::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: white;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+  z-index: 0;
+}
+
+.btn-gold:hover::before { transform: scaleX(1); }
+.btn-gold span { position: relative; z-index: 1; }
+.btn-gold:hover { color: var(--deep); }
+
+.btn-outline-gold {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(201,168,76,0.5);
+  padding: 15px 36px;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 600;
+  border-radius: 0;
+  transition: all 0.3s;
+  margin-left: 16px;
+  opacity: 0;
+  animation: fadeUp 1s 1s forwards;
+}
+
+.btn-outline-gold:hover {
+  background: rgba(201,168,76,0.1);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 60px;
+  opacity: 0;
+  animation: fadeUp 1s 1.2s forwards;
+}
+
+.hero-stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.hero-stat-label {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-top: 2px;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* MARQUEE */
+.marquee-strip {
+  background: var(--gold);
+  padding: 14px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee-inner {
+  display: inline-flex;
+  gap: 0;
+  animation: marquee 20s linear infinite;
+}
+
+.marquee-item {
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--deep);
+  padding: 0 30px;
+}
+
+.marquee-dot {
+  color: rgba(13,13,13,0.4);
+  margin: 0 10px;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* CATEGORY SECTION */
+.section-label {
+  font-size: 0.68rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  font-weight: 700;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--deep);
+}
+
+.section-title .italic {
+  font-style: italic;
+  color: var(--rose);
+}
+
+/* CATEGORY CARDS */
+.category-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-rows: 340px 340px;
+  gap: 14px;
+}
+
+.cat-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.cat-card:first-child {
+  grid-row: span 2;
+}
+
+.cat-card-bg {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+
+.cat-card:hover .cat-card-bg {
+  transform: scale(1.05);
+}
+
+.cat-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.1) 60%, transparent 100%);
+  transition: background 0.3s ease;
+}
+
+.cat-card:hover .cat-card-overlay {
+  background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.2) 60%, transparent 100%);
+}
+
+.cat-card-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 28px;
+  transform: translateY(8px);
+  transition: transform 0.3s ease;
+}
+
+.cat-card:hover .cat-card-content {
+  transform: translateY(0);
+}
+
+.cat-label {
+  font-size: 0.62rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.cat-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1.2;
+}
+
+.cat-card:first-child .cat-name { font-size: 2.4rem; }
+
+.cat-cta {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  font-weight: 600;
+  margin-top: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cat-card:hover .cat-cta { opacity: 1; }
+
+/* PRODUCT CARDS */
+.product-card {
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+}
+
+.product-img-wrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+}
+
+.product-img-svg {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img-svg {
+  transform: scale(1.04);
+}
+
+.product-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: var(--rose);
+  color: white;
+  font-size: 0.6rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 5px 10px;
+}
+
+.product-badge.new { background: var(--teal); }
+
+.product-wishlist {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  color: var(--rose);
+  font-size: 0.9rem;
+}
+
+.product-card:hover .product-wishlist { opacity: 1; }
+
+.product-info { padding: 18px 20px 22px; }
+
+.product-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--deep);
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.product-category {
+  font-size: 0.62rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #aaa;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--deep);
+}
+
+.product-price .old {
+  text-decoration: line-through;
+  color: #bbb;
+  font-size: 0.8rem;
+  font-weight: 400;
+  margin-left: 8px;
+}
+
+.product-colors {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.color-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1.5px solid white;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.color-dot:hover { transform: scale(1.3); }
+
+.btn-add-cart {
+  width: 100%;
+  background: var(--deep);
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 0.65rem;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: all 0.3s;
+  margin-top: 14px;
+}
+
+.btn-add-cart:hover {
+  background: var(--gold);
+  color: var(--deep);
+}
+
+/* BANNER SECTION */
+.promo-banner {
+  background: linear-gradient(135deg, #0d0d0d, #1c0d18, #0d1c1c);
+  padding: 90px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.promo-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(201,168,76,0.08) 0%, transparent 60%);
+}
+
+.promo-tag {
+  display: inline-block;
+  background: var(--rose);
+  color: white;
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 8px 20px;
+  margin-bottom: 24px;
+}
+
+.promo-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-weight: 900;
+  color: white;
+  line-height: 1.0;
+  margin-bottom: 16px;
+}
+
+.promo-title .gold { color: var(--gold); }
+
+.promo-desc {
+  color: rgba(255,255,255,0.55);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  max-width: 440px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+}
+
+.countdown-wrap {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.countdown-box {
+  text-align: center;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(201,168,76,0.25);
+  padding: 20px 24px;
+  min-width: 80px;
+}
+
+.countdown-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.countdown-unit {
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-top: 4px;
+}
+
+/* FEATURES */
+.features-section {
+  background: var(--cream);
+  padding: 70px 0;
+  border-top: 1px solid rgba(0,0,0,0.06);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.feature-item {
+  text-align: center;
+  padding: 10px 20px;
+  position: relative;
+}
+
+.feature-item + .feature-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 50px;
+  width: 1px;
+  background: rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  font-size: 1.2rem;
+  color: white;
+  box-shadow: 0 8px 24px rgba(201,168,76,0.3);
+}
+
+.feature-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--deep);
+  margin-bottom: 6px;
+}
+
+.feature-desc {
+  font-size: 0.78rem;
+  color: #888;
+  letter-spacing: 0.5px;
+  line-height: 1.5;
+}
+
+/* TESTIMONIALS */
+.testimonial-section { padding: 90px 0; background: white; }
+
+.testimonial-card {
+  background: var(--ivory);
+  padding: 40px 36px;
+  border-radius: 4px;
+  border-left: 3px solid var(--gold);
+  height: 100%;
+}
+
+.stars { color: var(--gold); font-size: 0.85rem; margin-bottom: 16px; }
+
+.testimonial-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.testimonial-author {
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--deep);
+}
+
+.testimonial-city {
+  font-size: 0.68rem;
+  letter-spacing: 1px;
+  color: #aaa;
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+/* INSTAGRAM GRID */
+.insta-section { padding: 80px 0; background: var(--charcoal); }
+
+.insta-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: white;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.insta-handle {
+  text-align: center;
+  color: var(--gold);
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 40px;
+}
+
+.insta-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+
+.insta-item {
+  aspect-ratio: 1;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.insta-item svg {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s;
+}
+
+.insta-item:hover svg { transform: scale(1.08); }
+
+.insta-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+  color: white;
+  font-size: 1.3rem;
+}
+
+.insta-item:hover .insta-overlay { opacity: 1; }
+
+/* NEWSLETTER */
+.newsletter-section {
+  padding: 90px 0;
+  background: linear-gradient(135deg, var(--blush), #fdeee4);
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter-section::before {
+  content: 'INSIGNIA';
+  position: absolute;
+  font-family: 'Playfair Display', serif;
+  font-size: 14vw;
+  font-weight: 900;
+  color: rgba(0,0,0,0.04);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  pointer-events: none;
+  letter-spacing: 10px;
+}
+
+.newsletter-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  color: var(--deep);
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.newsletter-sub {
+  text-align: center;
+  color: #888;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  margin-bottom: 40px;
+}
+
+.newsletter-form {
+  display: flex;
+  max-width: 480px;
+  margin: 0 auto;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 18px 24px;
+  border: none;
+  background: white;
+  font-size: 0.85rem;
+  outline: none;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.newsletter-btn {
+  background: var(--deep);
+  color: white;
+  border: none;
+  padding: 18px 32px;
+  font-size: 0.68rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newsletter-btn:hover { background: var(--rose); }
+
+/* FOOTER */
+footer {
+  background: var(--deep);
+  padding: 70px 0 0;
+  color: rgba(255,255,255,0.6);
+}
+
+.footer-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  letter-spacing: 5px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.footer-tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 24px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.7);
+  border-radius: 50%;
+  margin-right: 10px;
+  font-size: 0.85rem;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--deep);
+  transform: translateY(-3px);
+}
+
+.footer-heading {
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.footer-links { list-style: none; }
+
+.footer-links li { margin-bottom: 10px; }
+
+.footer-links a {
+  color: rgba(255,255,255,0.55);
+  text-decoration: none;
+  font-size: 0.82rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover { color: var(--gold); }
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 22px 0;
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-bottom-text {
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  color: rgba(255,255,255,0.3);
+}
+
+.payment-icons { display: flex; gap: 10px; align-items: center; }
+
+.payment-icons img {
+  height: 22px;
+  opacity: 0.5;
+  filter: grayscale(1);
+  transition: opacity 0.3s;
+}
+
+.payment-icons img:hover { opacity: 1; }
+
+/* SECTIONS */
+section { position: relative; }
+.py-section { padding: 90px 0; }
+
+/* CART TOAST */
+.cart-toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: var(--deep);
+  color: white;
+  padding: 16px 24px;
+  border-left: 3px solid var(--gold);
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  z-index: 9999;
+  transform: translateX(120%);
+  transition: transform 0.4s ease;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.cart-toast.show { transform: translateX(0); }
+
+/* MOBILE NAV */
+.navbar-toggler {
+  border: 1px solid rgba(201,168,76,0.4);
+  color: var(--gold);
+  padding: 6px 10px;
+}
+
+/* SCROLL REVEAL */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announce-bar">
+  ✦ Free Delivery on All Prepaid Orders &nbsp;&nbsp;|&nbsp;&nbsp; SALE NOW ON — Up to 70% OFF &nbsp;&nbsp;|&nbsp;&nbsp; New Arrivals Every Week ✦
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-custom">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <span class="navbar-brand-text">Insignia</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <i class="fas fa-bars" style="color:var(--gold)"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link-custom" href="#">Sale</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="#">Women</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="#">Men</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="#">Kids</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="#">Bags</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="#">Fragrances</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="#">New In</a></li>
+      </ul>
+      <div class="nav-icons d-flex align-items-center">
+        <a href="#"><i class="fas fa-search"></i></a>
+        <a href="#"><i class="fas fa-heart"></i></a>
+        <a href="#" id="cartBtn"><i class="fas fa-shopping-bag"></i></a>
+        <a href="#"><i class="far fa-user"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-visual">
+    <div class="hero-shoe-display">
+      <div class="shoe-svg-wrap">
+        <!-- Beautiful High Heel SVG Illustration -->
+        <svg width="520" height="520" viewBox="0 0 520 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="shoeGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#c9a84c"/>
+              <stop offset="50%" stop-color="#f0d080"/>
+              <stop offset="100%" stop-color="#8b6914"/>
+            </linearGradient>
+            <linearGradient id="soleGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#8b6914"/>
+              <stop offset="100%" stop-color="#5a4010"/>
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+              <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <radialGradient id="shineGrad" cx="30%" cy="30%" r="60%">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.4)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+            </radialGradient>
+          </defs>
+          <!-- Shadow -->
+          <ellipse cx="260" cy="480" rx="160" ry="18" fill="rgba(0,0,0,0.2)"/>
+          <!-- Heel -->
+          <path d="M190 420 L175 460 Q172 468 182 470 L200 468 Q208 467 210 460 L212 420 Z" fill="url(#soleGrad)"/>
+          <!-- Sole -->
+          <path d="M100 418 Q100 428 110 430 L350 430 Q360 430 362 420 L360 415 Q358 410 350 410 L112 410 Q102 410 100 418 Z" fill="url(#soleGrad)"/>
+          <!-- Upper body of shoe -->
+          <path d="M130 250 Q90 310 95 370 Q98 395 112 410 L350 410 Q362 408 365 395 Q368 380 360 360 Q340 300 290 270 Q250 250 210 245 Q175 242 150 248 Z" fill="url(#shoeGrad)"/>
+          <!-- Toe cap -->
+          <path d="M95 360 Q92 390 112 410 L240 410 L245 340 Q230 310 200 295 Q155 280 120 310 Q100 330 95 360 Z" fill="#b8922a"/>
+          <!-- Vamp / instep -->
+          <path d="M210 245 Q270 248 310 280 Q340 305 355 350 L360 395 Q320 360 280 340 Q250 328 230 320 L220 290 Q215 265 210 245 Z" fill="#dbb84a"/>
+          <!-- Strap across -->
+          <path d="M140 340 Q200 320 270 330 Q300 335 320 345" stroke="#8b6914" stroke-width="16" stroke-linecap="round" fill="none"/>
+          <path d="M140 340 Q200 320 270 330 Q300 335 320 345" stroke="#f0d080" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.6"/>
+          <!-- Ankle strap -->
+          <path d="M155 255 Q165 220 175 200 L200 195 Q210 192 220 200 L228 225 Q218 240 210 245" fill="#c9a84c" stroke="#8b6914" stroke-width="2"/>
+          <!-- Buckle -->
+          <rect x="190" y="198" width="24" height="16" rx="2" fill="#8b6914"/>
+          <rect x="194" y="202" width="16" height="8" rx="1" fill="#f0d080" opacity="0.8"/>
+          <!-- Shine overlay -->
+          <path d="M130 250 Q90 310 95 370 Q98 395 112 410 L350 410 Q362 408 365 395 Q368 380 360 360 Q340 300 290 270 Q250 250 210 245 Q175 242 150 248 Z" fill="url(#shineGrad)"/>
+          <!-- Decorative stitching -->
+          <path d="M310 280 Q340 305 355 350" stroke="rgba(139,105,20,0.5)" stroke-width="1.5" stroke-dasharray="5,4" fill="none"/>
+          <path d="M112 410 L112 395" stroke="#f0d080" stroke-width="1" opacity="0.5"/>
+          <!-- Glow accent -->
+          <path d="M290 270 Q250 250 210 245" stroke="rgba(240,208,128,0.6)" stroke-width="3" fill="none" filter="url(#glow)"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="container position-relative" style="z-index:2">
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="hero-content ps-0">
+          <div class="hero-eyebrow">New Collection 2025</div>
+          <h1 class="hero-title">
+            Step Into<br/>
+            <span class="italic">Luxury</span><br/>
+            Redefined
+          </h1>
+          <p class="hero-subtitle">Where craftsmanship meets elegance</p>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn-gold"><span>Shop Women</span></button>
+            <button class="btn-outline-gold">Explore Men</button>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-num">500+</div>
+              <div class="hero-stat-label">Styles</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">4.9★</div>
+              <div class="hero-stat-label">Rating</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">50K+</div>
+              <div class="hero-stat-label">Customers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span class="marquee-item">Women's Heels</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Men's Loafers</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Designer Bags</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Luxury Fragrances</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">New Arrivals</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Sale Up to 70% OFF</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Free Delivery</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Women's Heels</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Men's Loafers</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Designer Bags</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Luxury Fragrances</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">New Arrivals</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Sale Up to 70% OFF</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Free Delivery</span><span class="marquee-dot">✦</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="py-section" style="background:var(--ivory)">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label mb-2">Explore Our World</div>
+      <h2 class="section-title">Shop by <span class="italic">Category</span></h2>
+    </div>
+    <div class="category-grid reveal">
+
+      <!-- Women - Large -->
+      <div class="cat-card">
+        <svg class="cat-card-bg" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="womenBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1a0d1a"/>
+              <stop offset="100%" stop-color="#2a1428"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="700" fill="url(#womenBg)"/>
+          <!-- Abstract rose pattern -->
+          <circle cx="300" cy="200" r="180" fill="rgba(212,82,110,0.08)"/>
+          <circle cx="300" cy="200" r="120" fill="rgba(212,82,110,0.06)"/>
+          <!-- Shoe silhouettes decorative -->
+          <path d="M80 450 Q100 400 160 390 Q220 380 280 400 Q340 420 380 410 L395 430 Q350 450 280 445 Q200 440 140 460 Z" fill="rgba(201,168,76,0.15)"/>
+          <path d="M395 430 L400 490 Q398 498 390 496 L375 493 Q368 491 370 483 L380 440 Z" fill="rgba(201,168,76,0.1)"/>
+          <!-- High heel silhouette -->
+          <path d="M180 280 Q160 340 165 390 Q168 410 180 420 L340 420 Q355 418 358 405 Q362 385 350 360 Q330 305 290 285 Q250 268 220 265 Q198 263 185 270 Z" fill="rgba(201,168,76,0.18)"/>
+          <path d="M230 265 Q265 268 295 290 L305 330 Q280 318 250 315 Q222 312 205 320 Z" fill="rgba(240,208,128,0.12)"/>
+          <!-- Text hints -->
+          <text x="60" y="570" font-family="serif" font-size="90" fill="rgba(201,168,76,0.07)" font-weight="900">WOMEN</text>
+          <!-- Dots pattern -->
+          <circle cx="450" cy="120" r="3" fill="rgba(201,168,76,0.3)"/>
+          <circle cx="480" cy="140" r="2" fill="rgba(201,168,76,0.2)"/>
+          <circle cx="510" cy="110" r="4" fill="rgba(201,168,76,0.2)"/>
+          <circle cx="540" cy="155" r="2" fill="rgba(201,168,76,0.15)"/>
+        </svg>
+        <div class="cat-card-overlay"></div>
+        <div class="cat-card-content">
+          <div class="cat-label">Collection 2025</div>
+          <div class="cat-name">Women's<br/>Collection</div>
+          <div class="cat-cta">Shop Now <i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+
+      <!-- Men -->
+      <div class="cat-card">
+        <svg class="cat-card-bg" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="menBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0a1420"/>
+              <stop offset="100%" stop-color="#0d1e2a"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="340" fill="url(#menBg)"/>
+          <!-- Oxford shoe silhouette -->
+          <path d="M60 210 Q60 235 80 245 L290 245 Q310 245 315 230 Q320 215 310 200 Q285 165 240 155 Q200 148 170 155 Q120 165 85 195 Z" fill="rgba(201,168,76,0.2)"/>
+          <path d="M60 210 Q60 235 80 245 L180 245 L185 185 Q165 170 130 178 Q88 192 65 218 Z" fill="rgba(139,105,20,0.2)"/>
+          <path d="M180 154 Q220 152 250 165 Q280 178 295 200 L300 225 Q270 210 240 205 Q210 200 195 205 L185 185 Z" fill="rgba(240,208,128,0.12)"/>
+          <!-- Lace detail -->
+          <path d="M155 190 L200 185" stroke="rgba(201,168,76,0.4)" stroke-width="2"/>
+          <path d="M160 200 L205 195" stroke="rgba(201,168,76,0.3)" stroke-width="2"/>
+          <path d="M165 210 L210 205" stroke="rgba(201,168,76,0.3)" stroke-width="2"/>
+          <text x="30" y="320" font-family="serif" font-size="70" fill="rgba(201,168,76,0.06)" font-weight="900">MEN</text>
+          <circle cx="340" cy="60" r="60" fill="rgba(42,124,124,0.08)"/>
+        </svg>
+        <div class="cat-card-overlay"></div>
+        <div class="cat-card-content">
+          <div class="cat-label">Premium</div>
+          <div class="cat-name">Men's Shoes</div>
+          <div class="cat-cta">Shop Now <i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+
+      <!-- Bags -->
+      <div class="cat-card">
+        <svg class="cat-card-bg" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="bagBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1a0808"/>
+              <stop offset="100%" stop-color="#200e0e"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="340" fill="url(#bagBg)"/>
+          <!-- Handbag silhouette -->
+          <path d="M110 130 Q108 115 120 108 L280 108 Q292 108 290 130 L300 240 Q302 258 285 260 L115 260 Q98 258 100 240 Z" fill="rgba(201,168,76,0.18)"/>
+          <path d="M155 108 L155 85 Q155 68 175 65 L225 65 Q245 68 245 85 L245 108" stroke="rgba(201,168,76,0.5)" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <!-- Bag details -->
+          <line x1="110" y1="165" x2="290" y2="165" stroke="rgba(201,168,76,0.15)" stroke-width="1.5"/>
+          <rect x="175" y="178" width="50" height="35" rx="4" fill="rgba(139,105,20,0.3)"/>
+          <circle cx="200" cy="195" r="5" fill="rgba(240,208,128,0.5)"/>
+          <!-- Shine -->
+          <path d="M120 135 Q130 128 160 130 L160 165 Q135 162 122 155 Z" fill="rgba(255,255,255,0.05)"/>
+          <text x="30" y="320" font-family="serif" font-size="55" fill="rgba(201,168,76,0.06)" font-weight="900">BAGS</text>
+          <circle cx="350" cy="50" r="50" fill="rgba(212,82,110,0.06)"/>
+        </svg>
+        <div class="cat-card-overlay"></div>
+        <div class="cat-card-content">
+          <div class="cat-label">Accessories</div>
+          <div class="cat-name">Designer Bags</div>
+          <div class="cat-cta">Shop Now <i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+
+      <!-- Fragrances -->
+      <div class="cat-card">
+        <svg class="cat-card-bg" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="fragBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0d0a1a"/>
+              <stop offset="100%" stop-color="#12102a"/>
+            </linearGradient>
+            <linearGradient id="bottleGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="rgba(201,168,76,0.6)"/>
+              <stop offset="100%" stop-color="rgba(139,105,20,0.4)"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="340" fill="url(#fragBg)"/>
+          <!-- Perfume bottle -->
+          <rect x="155" y="140" width="90" height="130" rx="8" fill="url(#bottleGrad)"/>
+          <rect x="162" y="148" width="35" height="110" rx="3" fill="rgba(255,255,255,0.08)"/>
+          <rect x="175" y="115" width="50" height="30" rx="4" fill="rgba(201,168,76,0.5)"/>
+          <rect x="190" y="100" width="20" height="20" rx="2" fill="rgba(139,105,20,0.7)"/>
+          <circle cx="200" cy="100" r="6" fill="rgba(240,208,128,0.8)"/>
+          <!-- Spray wisps -->
+          <path d="M200 95 Q210 75 220 55" stroke="rgba(201,168,76,0.3)" stroke-width="1.5" fill="none" stroke-dasharray="3,4"/>
+          <path d="M200 95 Q185 72 175 50" stroke="rgba(201,168,76,0.2)" stroke-width="1.5" fill="none" stroke-dasharray="3,4"/>
+          <path d="M200 95 Q215 80 235 65" stroke="rgba(201,168,76,0.15)" stroke-width="1" fill="none" stroke-dasharray="3,4"/>
+          <!-- Label on bottle -->
+          <rect x="163" y="200" width="74" height="50" rx="2" fill="rgba(0,0,0,0.2)"/>
+          <text x="200" y="225" text-anchor="middle" font-family="serif" font-size="9" fill="rgba(240,208,128,0.9)" font-style="italic">Insignia</text>
+          <text x="200" y="240" text-anchor="middle" font-family="sans-serif" font-size="7" fill="rgba(240,208,128,0.5)" letter-spacing="2">PARFUM</text>
+          <!-- Stars/sparkles -->
+          <text x="100" y="180" font-size="14" fill="rgba(201,168,76,0.3)">✦</text>
+          <text x="290" y="200" font-size="10" fill="rgba(201,168,76,0.2)">✦</text>
+          <text x="130" y="120" font-size="8" fill="rgba(201,168,76,0.2)">✦</text>
+          <text x="270" y="140" font-size="16" fill="rgba(201,168,76,0.15)">✦</text>
+          <circle cx="60" cy="60" r="70" fill="rgba(42,124,124,0.08)"/>
+        </svg>
+        <div class="cat-card-overlay"></div>
+        <div class="cat-card-content">
+          <div class="cat-label">Luxury Scents</div>
+          <div class="cat-name">Fragrances</div>
+          <div class="cat-cta">Shop Now <i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="py-section" style="background:white">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end mb-5 reveal">
+      <div>
+        <div class="section-label mb-2">Hand-Picked for You</div>
+        <h2 class="section-title">Featured <span class="italic">Products</span></h2>
+      </div>
+      <a href="#" style="font-size:0.72rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:var(--gold-dark);text-decoration:none;">View All <i class="fas fa-arrow-right ms-1"></i></a>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-6 col-md-3 reveal">
+        <div class="product-card" onclick="addCart(this)">
+          <div class="product-img-wrap">
+            <svg class="product-img-svg" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="400" fill="#f5ede4"/>
+              <defs>
+                <linearGradient id="p1g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#c9a84c"/>
+                  <stop offset="100%" stop-color="#8b6914"/>
+                </linearGradient>
+              </defs>
+              <!-- Heel shoe -->
+              <path d="M60 240 Q55 280 65 305 Q70 320 85 325 L230 325 Q245 323 248 310 Q252 292 244 272 Q226 228 190 212 Q160 200 130 198 Q100 197 80 210 Z" fill="url(#p1g)"/>
+              <path d="M60 240 Q55 280 65 305 Q70 320 85 325 L165 325 L168 258 Q148 238 112 236 Q80 237 65 252 Z" fill="#b8922a"/>
+              <path d="M78 320 L72 355 Q70 362 78 364 L94 362 Q100 360 100 352 L102 320 Z" fill="#7a5510"/>
+              <path d="M130 198 Q168 202 192 218 Q220 238 238 268 L238 300 Q210 278 178 268 Q152 260 140 265 L132 230 Z" fill="rgba(240,208,128,0.4)"/>
+              <path d="M85 276 Q140 258 200 266" stroke="#8b6914" stroke-width="12" stroke-linecap="round" fill="none"/>
+              <path d="M85 276 Q140 258 200 266" stroke="#f0d080" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.5"/>
+              <text x="150" y="375" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="rgba(201,168,76,0.4)">Insignia</text>
+            </svg>
+            <span class="product-badge">Sale</span>
+            <div class="product-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Women · Heels</div>
+            <div class="product-name">Aurelie Stiletto Heel</div>
+            <div class="product-price">₨ 3,990 <span class="old">₨ 7,990</span></div>
+            <div class="product-colors">
+              <div class="color-dot" style="background:#c9a84c"></div>
+              <div class="color-dot" style="background:#1a1a1a"></div>
+              <div class="color-dot" style="background:#8b3030"></div>
+            </div>
+            <button class="btn-add-cart">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-6 col-md-3 reveal">
+        <div class="product-card" onclick="addCart(this)">
+          <div class="product-img-wrap">
+            <svg class="product-img-svg" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="400" fill="#e8eef5"/>
+              <defs>
+                <linearGradient id="p2g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2a3a5a"/>
+                  <stop offset="100%" stop-color="#1a2540"/>
+                </linearGradient>
+              </defs>
+              <!-- Oxford men's shoe -->
+              <path d="M45 235 Q45 275 65 290 L250 290 Q268 288 270 272 Q272 255 262 238 Q238 200 195 188 Q160 180 130 185 Q80 194 58 220 Z" fill="url(#p2g)"/>
+              <path d="M45 235 Q45 275 65 290 L165 290 L168 220 Q145 205 108 208 Q68 216 50 242 Z" fill="#1a2a4a"/>
+              <path d="M168 186 Q198 188 222 202 Q248 220 260 250 L264 278 Q240 262 210 256 Q185 252 175 257 L168 220 Z" fill="rgba(80,110,180,0.2)"/>
+              <path d="M135 218 L185 213" stroke="rgba(150,170,210,0.5)" stroke-width="2"/>
+              <path d="M138 228 L188 223" stroke="rgba(150,170,210,0.4)" stroke-width="2"/>
+              <path d="M140 238 L190 233" stroke="rgba(150,170,210,0.4)" stroke-width="2"/>
+              <ellipse cx="150" cy="202" rx="15" ry="7" fill="rgba(100,130,180,0.3)"/>
+              <text x="150" y="360" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="rgba(42,58,90,0.25)">Insignia</text>
+            </svg>
+            <span class="product-badge new">New</span>
+            <div class="product-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Men · Oxford</div>
+            <div class="product-name">Brunswick Oxford Classic</div>
+            <div class="product-price">₨ 6,490</div>
+            <div class="product-colors">
+              <div class="color-dot" style="background:#1a2540"></div>
+              <div class="color-dot" style="background:#4a3020"></div>
+              <div class="color-dot" style="background:#1a1a1a"></div>
+            </div>
+            <button class="btn-add-cart">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 - Bag -->
+      <div class="col-6 col-md-3 reveal">
+        <div class="product-card" onclick="addCart(this)">
+          <div class="product-img-wrap">
+            <svg class="product-img-svg" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="400" fill="#fdf0e8"/>
+              <defs>
+                <linearGradient id="p3g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#c9a84c"/>
+                  <stop offset="50%" stop-color="#e8c870"/>
+                  <stop offset="100%" stop-color="#a08030"/>
+                </linearGradient>
+              </defs>
+              <!-- Structured handbag -->
+              <rect x="65" y="155" width="170" height="150" rx="10" fill="url(#p3g)"/>
+              <rect x="65" y="185" width="170" height="2" fill="rgba(139,105,20,0.4)"/>
+              <!-- Handle -->
+              <path d="M105 155 L105 125 Q105 105 125 102 L175 102 Q195 105 195 125 L195 155" stroke="#8b6914" stroke-width="10" fill="none" stroke-linecap="round"/>
+              <!-- Clasp -->
+              <rect x="130" y="175" width="40" height="28" rx="4" fill="rgba(139,105,20,0.5)"/>
+              <circle cx="150" cy="189" r="7" fill="rgba(240,208,128,0.9)"/>
+              <circle cx="150" cy="189" r="3" fill="#8b6914"/>
+              <!-- Shine -->
+              <rect x="72" y="162" width="50" height="100" rx="8" fill="rgba(255,255,255,0.12)"/>
+              <!-- Stitching -->
+              <rect x="73" y="163" width="154" height="134" rx="8" fill="none" stroke="rgba(139,105,20,0.3)" stroke-width="2" stroke-dasharray="6,4"/>
+              <text x="150" y="370" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="rgba(139,105,20,0.3)">Insignia</text>
+            </svg>
+            <span class="product-badge">Sale</span>
+            <div class="product-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Bags · Handbag</div>
+            <div class="product-name">Lumière Tote Bag</div>
+            <div class="product-price">₨ 5,490 <span class="old">₨ 9,990</span></div>
+            <div class="product-colors">
+              <div class="color-dot" style="background:#c9a84c"></div>
+              <div class="color-dot" style="background:#8b3030"></div>
+              <div class="color-dot" style="background:#2a3a5a"></div>
+            </div>
+            <button class="btn-add-cart">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 - Sneaker -->
+      <div class="col-6 col-md-3 reveal">
+        <div class="product-card" onclick="addCart(this)">
+          <div class="product-img-wrap">
+            <svg class="product-img-svg" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="400" fill="#f0f5f0"/>
+              <defs>
+                <linearGradient id="p4g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#f5f5f5"/>
+                  <stop offset="100%" stop-color="#e0e0e0"/>
+                </linearGradient>
+              </defs>
+              <!-- Sneaker -->
+              <path d="M40 255 Q40 285 58 295 L255 295 Q275 293 278 278 Q280 263 272 248 Q255 218 210 205 Q175 196 145 200 Q90 208 60 238 Z" fill="url(#p4g)"/>
+              <path d="M40 255 Q40 285 58 295 L170 295 L175 235 Q150 220 110 222 Q68 230 48 260 Z" fill="rgba(42,124,124,0.12)"/>
+              <path d="M175 200 Q210 202 238 220 Q262 238 272 262 L275 285 Q250 268 218 260 Q192 254 182 258 L175 235 Z" fill="rgba(42,124,124,0.15)"/>
+              <!-- Swoosh-like detail -->
+              <path d="M80 258 Q140 240 210 248 Q240 252 260 262" stroke="rgba(42,124,124,0.7)" stroke-width="6" stroke-linecap="round" fill="none"/>
+              <!-- Sole -->
+              <path d="M40 280 L40 295 Q40 302 48 304 L255 304 Q265 304 268 295 L268 280 Z" fill="rgba(42,124,124,0.2)"/>
+              <!-- Laces -->
+              <path d="M140 230 L175 226" stroke="rgba(100,100,100,0.4)" stroke-width="3"/>
+              <path d="M143 240 L178 236" stroke="rgba(100,100,100,0.35)" stroke-width="3"/>
+              <path x1="146" y1="250" x2="181" y2="246" stroke="rgba(100,100,100,0.3)" stroke-width="3"/>
+              <text x="150" y="365" text-anchor="middle" font-family="serif" font-style="italic" font-size="13" fill="rgba(42,124,124,0.25)">Insignia</text>
+            </svg>
+            <span class="product-badge new">New</span>
+            <div class="product-wishlist"><i class="far fa-heart"></i></div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Women · Sneakers</div>
+            <div class="product-name">Cloud Step Canvas</div>
+            <div class="product-price">₨ 3,490</div>
+            <div class="product-colors">
+              <div class="color-dot" style="background:#f5f5f5;border:1px solid #ddd"></div>
+              <div class="color-dot" style="background:#2a3a5a"></div>
+              <div class="color-dot" style="background:#c9a84c"></div>
+            </div>
+            <button class="btn-add-cart">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROMO BANNER -->
+<section class="promo-banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-5 mb-lg-0 reveal">
+        <div class="promo-tag">Limited Time Offer</div>
+        <h2 class="promo-title">Up to <span class="gold">70%</span><br/>OFF Sale</h2>
+        <p class="promo-desc">Our biggest sale of the year. Premium footwear, bags, and fragrances at unbeatable prices. Ends soon — don't miss out.</p>
+        <div class="countdown-wrap">
+          <div class="countdown-box">
+            <div class="countdown-num" id="cd-hours">08</div>
+            <div class="countdown-unit">Hours</div>
+          </div>
+          <div class="countdown-box">
+            <div class="countdown-num" id="cd-mins">24</div>
+            <div class="countdown-unit">Mins</div>
+          </div>
+          <div class="countdown-box">
+            <div class="countdown-num" id="cd-secs">00</div>
+            <div class="countdown-unit">Secs</div>
+          </div>
+        </div>
+        <div class="mt-4">
+          <button class="btn-gold mt-3"><span>Shop the Sale</span></button>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="text-center">
+          <svg width="420" height="340" viewBox="0 0 420 340" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="promoShoeg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#d4526e"/>
+                <stop offset="60%" stop-color="#b83050"/>
+                <stop offset="100%" stop-color="#8a1a38"/>
+              </linearGradient>
+              <filter id="promoGlow">
+                <feGaussianBlur stdDeviation="12" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <!-- Background circle glow -->
+            <circle cx="210" cy="170" r="130" fill="rgba(212,82,110,0.08)"/>
+            <!-- Rose/Red party shoe -->
+            <path d="M90 200 Q85 240 98 265 Q105 278 120 280 L310 280 Q325 278 328 262 Q332 242 322 218 Q300 170 258 155 Q222 144 188 148 Q140 156 108 186 Z" fill="url(#promoShoeg)" filter="url(#promoGlow)"/>
+            <path d="M90 200 Q85 240 98 265 Q105 278 120 280 L210 280 L214 208 Q190 188 152 186 Q110 190 94 220 Z" fill="#a02848"/>
+            <path d="M138 280 L130 320 Q128 328 138 330 L156 328 Q164 326 164 318 L165 280 Z" fill="#7a1a30"/>
+            <path d="M188 148 Q228 152 260 172 Q290 194 318 226 L320 260 Q290 240 258 230 Q230 224 218 228 L212 190 Z" fill="rgba(255,120,150,0.15)"/>
+            <!-- Bow decoration -->
+            <path d="M190 168 Q200 155 215 165 Q225 172 215 182 Q205 190 195 182 Q185 175 190 168 Z" fill="#f0a0b8"/>
+            <path d="M215 165 Q230 155 240 168 Q245 178 232 182 Q222 186 216 178 Q210 172 215 165 Z" fill="#f0a0b8"/>
+            <circle cx="215" cy="173" r="6" fill="#d4526e"/>
+            <!-- Strap -->
+            <path d="M145 196 Q195 182 245 190" stroke="#8a1a38" stroke-width="10" stroke-linecap="round" fill="none"/>
+            <path d="M145 196 Q195 182 245 190" stroke="rgba(255,150,180,0.4)" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <!-- Sparkles -->
+            <text x="320" y="120" font-size="22" fill="rgba(201,168,76,0.5)">✦</text>
+            <text x="70" y="150" font-size="16" fill="rgba(201,168,76,0.4)">✦</text>
+            <text x="350" y="220" font-size="12" fill="rgba(201,168,76,0.3)">✦</text>
+            <text x="60" y="280" font-size="18" fill="rgba(201,168,76,0.25)">✦</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section">
+  <div class="container">
+    <div class="row reveal">
+      <div class="col-6 col-md-3">
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-truck"></i></div>
+          <div class="feature-title">Free Delivery</div>
+          <div class="feature-desc">Free shipping on all prepaid orders across Pakistan</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-undo-alt"></i></div>
+          <div class="feature-title">Easy Returns</div>
+          <div class="feature-desc">Hassle-free 7-day returns on all products</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+          <div class="feature-title">Authentic Quality</div>
+          <div class="feature-desc">100% genuine products with quality guarantee</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="feature-item">
+          <div class="feature-icon"><i class="fas fa-headset"></i></div>
+          <div class="feature-title">24/7 Support</div>
+          <div class="feature-desc">Dedicated customer service around the clock</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonial-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label mb-2">What They Say</div>
+      <h2 class="section-title">Customer <span class="italic">Love</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Absolutely love my new heels from Insignia. The quality is outstanding and the packaging was so luxurious. Will definitely be ordering again!"</p>
+          <div class="testimonial-author">Ayesha Malik</div>
+          <div class="testimonial-city">Lahore</div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"The Oxford shoes I ordered are exactly as pictured — beautifully crafted, comfortable from day one. Pakistan finally has a brand that competes globally."</p>
+          <div class="testimonial-author">Hassan Raza</div>
+          <div class="testimonial-city">Karachi</div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"The fragrance I bought smells divine and lasted all day. I get compliments every time I wear it. The delivery was also incredibly fast!"</p>
+          <div class="testimonial-author">Sana Tariq</div>
+          <div class="testimonial-city">Islamabad</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="insta-section">
+  <div class="container-fluid px-3">
+    <div class="insta-title reveal">Follow Our Story</div>
+    <div class="insta-handle reveal">@insignia.pk</div>
+    <div class="insta-grid">
+      <!-- 6 styled instagram tiles -->
+      <div class="insta-item">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="200" height="200" fill="#1a0d18"/>
+          <path d="M40 130 Q50 100 80 92 Q110 84 140 100 Q170 118 180 140 L180 180 L40 180 Z" fill="rgba(212,82,110,0.3)"/>
+          <path d="M50 140 Q70 105 110 98 Q140 95 160 115" stroke="rgba(201,168,76,0.5)" stroke-width="2" fill="none"/>
+          <circle cx="150" cy="60" r="40" fill="rgba(201,168,76,0.08)"/>
+          <text x="100" y="55" text-anchor="middle" font-family="serif" font-size="28" fill="rgba(201,168,76,0.15)" font-style="italic">S</text>
+        </svg>
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="200" height="200" fill="#0a1a18"/>
+          <rect x="50" y="60" width="100" height="130" rx="8" fill="rgba(42,124,124,0.25)"/>
+          <rect x="75" y="42" width="50" height="22" rx="4" fill="rgba(42,124,124,0.3)"/>
+          <rect x="88" y="32" width="24" height="14" rx="2" fill="rgba(42,124,124,0.4)"/>
+          <rect x="65" y="135" width="70" height="35" rx="2" fill="rgba(0,0,0,0.2)"/>
+          <text x="100" y="158" text-anchor="middle" font-family="serif" font-size="9" fill="rgba(201,168,76,0.8)" font-style="italic">Insignia</text>
+        </svg>
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="200" height="200" fill="#0d1420"/>
+          <path d="M20 140 Q20 165 38 172 L172 172 Q188 170 190 155 Q192 140 184 126 Q166 95 136 85 Q110 78 88 82 Q50 90 30 122 Z" fill="rgba(42,58,90,0.4)"/>
+          <path d="M20 140 Q20 165 38 172 L110 172 L112 118 Q90 108 60 110 Q28 118 22 145 Z" fill="rgba(30,45,70,0.3)"/>
+          <path d="M88 136 Q128 122 168 130" stroke="rgba(100,130,200,0.6)" stroke-width="6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="200" height="200" fill="#1a100a"/>
+          <rect x="55" y="80" width="90" height="90" rx="8" fill="rgba(201,168,76,0.2)"/>
+          <path d="M80 80 L80 62 Q80 50 90 48 L110 48 Q120 50 120 62 L120 80" stroke="rgba(201,168,76,0.6)" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <rect x="85" y="108" width="30" height="22" rx="3" fill="rgba(139,105,20,0.4)"/>
+          <circle cx="100" cy="119" r="5" fill="rgba(240,208,128,0.6)"/>
+          <rect x="60" y="87" width="26" height="72" rx="6" fill="rgba(255,255,255,0.06)"/>
+        </svg>
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="200" height="200" fill="#180a10"/>
+          <circle cx="100" cy="80" r="55" fill="rgba(212,82,110,0.1)"/>
+          <path d="M55 130 Q65 105 90 96 Q118 87 144 100 Q162 112 168 135 L168 168 L55 168 Z" fill="rgba(212,82,110,0.2)"/>
+          <path d="M78 120 Q96 108 120 112 Q140 116 152 130" stroke="rgba(212,82,110,0.6)" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <text x="100" y="75" text-anchor="middle" font-size="30" fill="rgba(201,168,76,0.15)">✦</text>
+        </svg>
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <rect width="200" height="200" fill="#0d1a10"/>
+          <circle cx="100" cy="100" r="75" fill="rgba(42,124,124,0.08)"/>
+          <path d="M35 138 Q45 108 80 96 Q115 84 148 100 Q172 118 175 145" stroke="rgba(42,124,124,0.4)" stroke-width="3" fill="none"/>
+          <path d="M40 145 Q55 112 88 100 Q118 90 150 106" stroke="rgba(201,168,76,0.3)" stroke-width="2" fill="none"/>
+          <text x="100" y="165" text-anchor="middle" font-family="serif" font-size="14" fill="rgba(201,168,76,0.3)" font-style="italic" letter-spacing="3">INSIGNIA</text>
+        </svg>
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="newsletter-title">Join the <em>Insignia</em> Family</h2>
+      <p class="newsletter-sub">Subscribe for exclusive offers, new arrivals & style inspiration</p>
+      <div class="newsletter-form">
+        <input class="newsletter-input" type="email" placeholder="Your email address" id="emailInput"/>
+        <button class="newsletter-btn" onclick="subscribeNewsletter()">Subscribe</button>
+      </div>
+      <p style="text-align:center;font-size:0.7rem;color:#bbb;margin-top:14px;letter-spacing:0.5px">
+        No spam, ever. Unsubscribe anytime.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5 mb-5">
+      <div class="col-lg-4">
+        <span class="footer-brand">Insignia</span>
+        <p class="footer-tagline">"Step into your best self."</p>
+        <p style="font-size:0.82rem;line-height:1.7;color:rgba(255,255,255,0.4);max-width:300px">Pakistan's premier fashion destination for shoes, bags, and fragrances. Crafted with love, worn with pride.</p>
+        <div class="footer-social mt-4">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-pinterest-p"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Shop</div>
+        <ul class="footer-links">
+          <li><a href="#">Women's Shoes</a></li>
+          <li><a href="#">Men's Shoes</a></li>
+          <li><a href="#">Bags</a></li>
+          <li><a href="#">Fragrances</a></li>
+          <li><a href="#">Sale</a></li>
+          <li><a href="#">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Help</div>
+        <ul class="footer-links">
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Store Locator</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <div class="footer-heading">Visit Us</div>
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.45);line-height:1.8">
+          <i class="fas fa-map-marker-alt me-2" style="color:var(--gold)"></i>Main Boulevard, Gulberg III, Lahore<br/>
+          <i class="fas fa-map-marker-alt me-2" style="color:var(--gold)"></i>Zamzama, Phase V, Karachi<br/>
+          <i class="fas fa-map-marker-alt me-2" style="color:var(--gold)"></i>F-7 Markaz, Islamabad
+        </p>
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.45);margin-top:16px">
+          <i class="fas fa-phone me-2" style="color:var(--gold)"></i>+92 300 0000000<br/>
+          <i class="fas fa-envelope me-2" style="color:var(--gold)"></i>hello@insignia.com.pk
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-text">© 2025 Insignia PK. All rights reserved.</div>
+      <div class="footer-bottom-text">Designed with ♥ in Pakistan</div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART TOAST -->
+<div class="cart-toast" id="cartToast">
+  <i class="fas fa-check me-2" style="color:var(--gold)"></i> Added to your bag!
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script>
+// Countdown Timer
+function startCountdown() {
+  let hours = 8, mins = 24, secs = 0;
+  setInterval(() => {
+    secs--;
+    if (secs < 0) { secs = 59; mins--; }
+    if (mins < 0) { mins = 59; hours--; }
+    if (hours < 0) { hours = 23; }
+    document.getElementById('cd-hours').textContent = String(hours).padStart(2,'0');
+    document.getElementById('cd-mins').textContent = String(mins).padStart(2,'0');
+    document.getElementById('cd-secs').textContent = String(secs).padStart(2,'0');
+  }, 1000);
+}
+startCountdown();
+
+// Cart toast
+function addCart(el) {
+  const toast = document.getElementById('cartToast');
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 2500);
+}
+
+// Newsletter
+function subscribeNewsletter() {
+  const input = document.getElementById('emailInput');
+  if (input.value.includes('@')) {
+    input.value = '';
+    input.placeholder = '✓ You\'re subscribed! Thank you.';
+    input.style.color = 'var(--teal)';
+    setTimeout(() => {
+      input.placeholder = 'Your email address';
+      input.style.color = '';
+    }, 3000);
+  }
+}
+
+// Scroll Reveal
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, 80 * (Array.from(reveals).indexOf(entry.target) % 4));
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+reveals.forEach(r => observer.observe(r));
+
+// Sticky navbar shrink
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('.navbar-custom');
+  if (window.scrollY > 60) {
+    nav.style.padding = '10px 0';
+  } else {
+    nav.style.padding = '18px 0';
+  }
+});
+
+// Wishlist toggle
+document.querySelectorAll('.product-wishlist').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const icon = btn.querySelector('i');
+    icon.classList.toggle('far');
+    icon.classList.toggle('fas');
+    btn.style.color = icon.classList.contains('fas') ? 'var(--rose)' : '';
+  });
+});
+</script>
+</body>
+</html>
